@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en-US">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" width="width=device-width">
+    <title> my cat photo app</title>
+</head>
+
+<body>
+    <header>
+        <h1>CAT PHOTO APP</h1>
+        <ul>
+            <li><a href="./Assignments/Assignment1/WaecRegisteration.html">Click here to fill the waec form</a></li>
+            <li><a href="#CatForm">Click here to fill the cat form</a></li>
+        </ul>
+    </header>
+    <main>
+        <section>
+            <h2>Cat Photos</h2>
+            <!-- Add photo links to cat application -->
+            <p>See more <a href="https://cats.com" target="_blank"> cat photos </a> in our gallery</p>
+            <a href="https://cats.com" target="_blank"> <img src="images\Cat1.png" width="200"> </a>
+        </section>
+        <section>
+            <h2>Cat lists</h2>
+            <h3> Things cats love</h3>
+            <ul>
+                <li> They love milk</li>
+                <li> They love playing with yarns</li>
+            </ul>
+            <figure>
+                <img src="images\milk1.png" width="200" alt="A glass bowl of milk">
+                <figcaption> A bowl of milk</figcaption>
+            </figure>
+
+            <h3>Things cats hate</h3>
+            <ol>
+                <li>They dont like water</li>
+                <li>They dont like other cats</li>
+                <li>They dont like thunder</li>
+            </ol>
+            <figure>
+                <img src="images\cats7.png" width="200" alt="A group of cats">
+                <figcaption> A group of cats</figcaption>
+            </figure>
+        </section>
+        <section id="CatForm">
+            <h2>Cat Form</h2>
+            <form> 
+                <fieldset>
+                    <legend>Is your cat an indoor or outdoor cat</legend>
+                    <label><input type="radio" name="Indoor-Outdoor" id="indoor" value="indoor">Indoor</label>
+                    <input type="radio" name="Indoor-Outdoor" id="outdoor" value="outdoor">
+                    <label for="outdoor">Outdoor</label>
+                </fieldset>
+                <fieldset>
+                    <legend>What is your cat personality??</legend>
+                    <label for="lazy"><input type="checkbox" name="personality" value="lazy" id="lazy">Lazy</label>
+                    <label for="loving"><input type="checkbox" name="personality" value="loving" id="loving">Loving</label>
+                    <label for="energetic"><input type="checkbox" name="personality" value="energetic" id="energetic">Energetic</label>
+
+                </fieldset>
+                <fieldset aria-required="true">
+                    <legend>What is the gender of your cat??</legend>
+                    <label for="male"><input type="radio" name="gender" value="male" id="male" required>Male</label>
+                    <label for="female"><input type="radio" name="gender" value="female" id="female" required>Female</label>
+
+                </fieldset>
+                <fieldset>
+                    <legend>What is your cate date of birth??</legend>
+                    <input type="date">
+                </fieldset>
+                <input type="text" placeholder="What is your name??" ><br><br>
+                <button type="submit">Submit</button>
+                <!-- s<input type="submit"> -->
+            </form>
+        </section>
+        <section>
+            <table>
+                <thead>
+                    <th>name</th>
+                    <th>class</th>
+                    <th>age</th>
+                </thead>
+                <tbody>
+                    <tr>
+                    <td style="border: 1px solid red;">Princess</td>
+                    <td style="border: 1px solid red;">Class 9</td>
+                    <td style="border: 1px solid red;">14</td>
+                    </tr>
+                    <tr>
+                        <td></td>
+
+
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+    <br><br><br>
+    <footer>
+        <p>Created by Princess</p>
+        <small>Created by Princess</small>
+    </footer>
+</body>
+
+</html>
